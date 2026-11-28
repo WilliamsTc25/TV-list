@@ -1,458 +1,441 @@
 #EXTM3U
-#EXTINF:-1,tvg-name="CCTV4K" tvg-logo="https://epg.112114.xyz/logo/CCTV4K.png" group-title="央视",CCTV4K
+#EXTINF:-1 tvg-id="106" tvg-name="CCTV4K" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4k.png" group-title="央视",CCTV4K
 http://120.210.193.151:8006/120000000058/G_CCTV-4K-HD/index.m3u8
-#EXTINF:-1,tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://epg.112114.xyz/logo/CCTV16.png" group-title="央视",CCTV-16-4K
+#EXTINF:-1 tvg-id="1864" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV-16-4K
 http://120.210.193.151:8006/120000000058/G_CCTV-16-4K/index.m3u8
-#EXTINF:-1,tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.112114.xyz/logo/湖南卫视.png" group-title="卫视",湖南卫视4K
+#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视",湖南卫视4K
 http://120.210.193.151:8006/120000000058/G_HUNAN-4K/index.m3u8
-#EXTINF:-1,tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://epg.112114.xyz/logo/CCTV1.png" group-title="央视",CCTV-1
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视",CCTV-1
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv1hd4mc/index.m3u8
-#EXTINF:-1,tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://epg.112114.xyz/logo/CCTV2.png" group-title="央视",CCTV-2
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV-2
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv2hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://epg.112114.xyz/logo/CCTV3.png" group-title="央视",CCTV-3
+#EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV3.png" group-title="央视",CCTV-3
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv3hd/index.m3u8
-#EXTINF:-1,tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://epg.112114.xyz/logo/CCTV4.png" group-title="央视",CCTV-4
+#EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV4.png" group-title="央视",CCTV-4
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv4sd/index.m3u8
-#EXTINF:-1,tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://epg.112114.xyz/logo/CCTV5.png" group-title="央视",CCTV-5
+#EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5.png" group-title="央视",CCTV-5
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv5hd/index.m3u8
-#EXTINF:-1,tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://epg.112114.xyz/logo/CCTV6.png" group-title="央视",CCTV-6
+#EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV6.png" group-title="央视",CCTV-6
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv6hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://epg.112114.xyz/logo/CCTV7.png" group-title="央视",CCTV-7
+#EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV7.png" group-title="央视",CCTV-7
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv7hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://epg.112114.xyz/logo/CCTV8.png" group-title="央视",CCTV-8
+#EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV8.png" group-title="央视",CCTV-8
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv8hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://epg.112114.xyz/logo/CCTV9.png" group-title="央视",CCTV-9
+#EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV9.png" group-title="央视",CCTV-9
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv9hd4mc/index.m3u8
-#EXTINF:-1,tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://epg.112114.xyz/logo/CCTV10.png" group-title="央视",CCTV-10
+#EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV10.png" group-title="央视",CCTV-10
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/4M-cctv10hd/index.m3u8
-#EXTINF:-1,tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://epg.112114.xyz/logo/CCTV11.png" group-title="央视",CCTV-11
+#EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV11.png" group-title="央视",CCTV-11
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv11/index.m3u8
-#EXTINF:-1,tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://epg.112114.xyz/logo/CCTV12.png" group-title="央视",CCTV-12
+#EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV12.png" group-title="央视",CCTV-12
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv12hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://epg.112114.xyz/logo/CCTV13.png" group-title="央视",CCTV-13
+#EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV13.png" group-title="央视",CCTV-13
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv13xwhd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://epg.112114.xyz/logo/CCTV14.png" group-title="央视",CCTV-14
+#EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV14.png" group-title="央视",CCTV-14
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctvsehd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://epg.112114.xyz/logo/CCTV15.png" group-title="央视",CCTV-15
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视",CCTV-15
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctvyysd4mc/index.m3u8
-#EXTINF:-1,tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://epg.112114.xyz/logo/CCTV16.png" group-title="央视",CCTV-16
+#EXTINF:-1 tvg-id="1864" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV-16
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv16hd8m/index.m3u8
-#EXTINF:-1,tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://epg.112114.xyz/logo/CCTV17.png" group-title="央视",CCTV-17
+#EXTINF:-1 tvg-id="17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="央视",CCTV-17
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv17hd4mc/index.m3u8
-#EXTINF:-1,tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://epg.112114.xyz/logo/CCTV5+.png" group-title="央视",CCTV-5+
+#EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV5+.png" group-title="央视",CCTV-5+
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv5hd8m/index.m3u8
-#EXTINF:-1 ,安徽经济HD
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安徽经济HD
 http://120.210.193.151:8006/120000001002/XMTah_jjhd/index.m3u8
-#EXTINF:-1 ,安徽影视HD
+#EXTINF:-1 tvg-id="1026" tvg-name="安徽影视" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/AHTV3/AHTV3_140x140.png" group-title="地方",安徽影视HD
 http://120.210.193.151:8006/120000001002/XMTah_yshd/index.m3u8
-#EXTINF:-1 ,安徽科教HD
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安徽科教HD
 http://120.210.193.151:8006/120000001002/XMTah_kjhd/index.m3u8
-#EXTINF:-1 ,安徽综艺HD
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安徽综艺HD
 http://120.210.193.151:8006/120000001002/XMTah_zyhd/index.m3u8
-#EXTINF:-1 ,安徽公共HD
+#EXTINF:-1 tvg-id="1027" tvg-name="安徽公共" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/AHTV5/AHTV5_140x140.png" group-title="地方",安徽公共HD
 http://120.210.193.151:8006/120000001002/XMTah_gghd/index.m3u8
-#EXTINF:-1 ,合肥新闻HD(ah)
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",合肥新闻HD(ah)
 http://120.210.193.151:8006/120000001002/XMThfxw/index.m3u8
-#EXTINF:-1 group-title="数字移动" tvg-name="CHC影迷电影" tvg-logo="https://epg.112114.xyz/logo/CHC影迷电影.png" epg-url="https://gitee.com/taksssss/tv/raw/main/epg/erw.xml.gz",CHC影迷电影
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",CHC影迷电影
 http://120.210.193.151:8006/120000001002/XMTgqdy/1.m3u8
-#EXTINF:-1 group-title="数字移动" tvg-name="CHC家庭影院" tvg-logo="https://epg.112114.xyz/logo/CHC家庭影院.png" epg-url="https://gitee.com/taksssss/tv/raw/main/epg/erw.xml.gz",CHC家庭影院
+#EXTINF:-1 tvg-id="1644" tvg-name="CHC家庭电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC2.jpg" group-title="数字付费",CHC家庭影院
 http://120.210.193.151:8006/120000001002/XMTjtyy/1.m3u8
-#EXTINF:-1 group-title="数字移动" tvg-name="CHC动作电影" tvg-logo="https://epg.112114.xyz/logo/CHC动作电影.png" epg-url="https://gitee.com/taksssss/tv/raw/main/epg/erw.xml.gz",CHC动作电影
+#EXTINF:-1 tvg-id="1643" tvg-name="CHC动作电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC1.jpg" group-title="数字付费",CHC动作电影
 http://120.210.193.151:8006/120000001002/XMTdzdy/1.m3u8
-#EXTINF:-1,tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://epg.112114.xyz/logo/安徽卫视.png" group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-id="32" tvg-name="安徽卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png" group-title="卫视",安徽卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/ahwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.112114.xyz/logo/湖南卫视.png" group-title="卫视",湖南卫视
+#EXTINF:-1 tvg-id="27" tvg-name="湖南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hunan.png" group-title="卫视",湖南卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hunanwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.112114.xyz/logo/东方卫视.png" group-title="卫视",东方卫视
+#EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视",东方卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dfwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.112114.xyz/logo/北京卫视.png" group-title="卫视",北京卫视
+#EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视",北京卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/bjwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.112114.xyz/logo/浙江卫视.png" group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-id="28" tvg-name="浙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/zhejiang.png" group-title="卫视",浙江卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/zjwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.112114.xyz/logo/江苏卫视.png" group-title="卫视",江苏卫视
+#EXTINF:-1 tvg-id="29" tvg-name="江苏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangsu.png" group-title="卫视",江苏卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jswshd8m/index.m3u8
-#EXTINF:-1,tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://epg.112114.xyz/logo/天津卫视.png" group-title="卫视",天津卫视
+#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视",天津卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/tjwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.112114.xyz/logo/山东卫视.png" group-title="卫视",山东卫视
+#EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视",山东卫视
 http://120.210.193.151:8006/120000001002/XMTsdwshd/index.m3u8
-#EXTINF:-1,tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.112114.xyz/logo/辽宁卫视.png" group-title="卫视",辽宁卫视
+#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视",辽宁卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/lnwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.112114.xyz/logo/深圳卫视.png" group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视",深圳卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/szwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.112114.xyz/logo/江西卫视.png" group-title="卫视",江西卫视
+#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视",江西卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jxws8m/index.m3u8
-#EXTINF:-1,tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.112114.xyz/logo/贵州卫视.png" group-title="卫视",贵州卫视
+#EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视",贵州卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/gzwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://epg.112114.xyz/logo/吉林卫视.png" group-title="卫视",吉林卫视
+#EXTINF:-1 tvg-id="51" tvg-name="吉林卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jilin.png" group-title="卫视",吉林卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jlwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.112114.xyz/logo/广东卫视.png" group-title="卫视",广东卫视
+#EXTINF:-1 tvg-id="33" tvg-name="广东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangdong.png" group-title="卫视",广东卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/gdwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://epg.112114.xyz/logo/湖北卫视.png" group-title="卫视",湖北卫视
+#EXTINF:-1 tvg-id="48" tvg-name="湖北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png" group-title="卫视",湖北卫视
 http://120.210.193.151:8006/120000001001/wlds:8080/ysten-business/live/pltv-hubeistv/1.m3u8
-#EXTINF:-1,tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://epg.112114.xyz/logo/河北卫视.png" group-title="卫视",河北卫视
+#EXTINF:-1 tvg-id="45" tvg-name="河北卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hebei.png" group-title="卫视",河北卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hbws/index.m3u8
-#EXTINF:-1,tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://epg.112114.xyz/logo/山西卫视.png" group-title="卫视",山西卫视
+#EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png" group-title="卫视",山西卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/shanxiws/index.m3u8
-#EXTINF:-1,tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.112114.xyz/logo/重庆卫视.png" group-title="卫视",重庆卫视
+#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视",重庆卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cqws8m/index.m3u8
-#EXTINF:-1,tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.112114.xyz/logo/四川卫视.png" group-title="卫视",四川卫视
+#EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视",四川卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/scwshd/index.m3u8
-#EXTINF:-1,tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://epg.112114.xyz/logo/广西卫视.png" group-title="卫视",广西卫视
+#EXTINF:-1 tvg-id="43" tvg-name="广西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guangxi.png" group-title="卫视",广西卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/gxwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://epg.112114.xyz/logo/陕西卫视.png" group-title="卫视",陕西卫视
+#EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi.png" group-title="卫视",陕西卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/sxwssd4m/index.m3u8
-#EXTINF:-1,tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://epg.112114.xyz/logo/甘肃卫视.png" group-title="卫视",甘肃卫视
+#EXTINF:-1 tvg-id="42" tvg-name="甘肃卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="卫视",甘肃卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/gswssd4m/index.m3u8
-#EXTINF:-1,tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://epg.112114.xyz/logo/宁夏卫视.png" group-title="卫视",宁夏卫视
+#EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/ningxia.png" group-title="卫视",宁夏卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/nxwssd4m/index.m3u8
-#EXTINF:-1,tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://epg.112114.xyz/logo/青海卫视.png" group-title="卫视",青海卫视
+#EXTINF:-1 tvg-id="59" tvg-name="青海卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="卫视",青海卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/qhwssd4m/index.m3u8
-#EXTINF:-1,tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="https://epg.112114.xyz/logo/旅游卫视.png" group-title="卫视",旅游卫视
+#EXTINF:-1 tvg-id="37" tvg-name="旅游卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/lvyou.png" group-title="卫视",旅游卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hainanwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://epg.112114.xyz/logo/新疆卫视.png" group-title="卫视",新疆卫视
+#EXTINF:-1 tvg-id="57" tvg-name="新疆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xinjiang.png" group-title="卫视",新疆卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/xjwssd4m/index.m3u8
-#EXTINF:-1,tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://epg.112114.xyz/logo/兵团卫视.png" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="61" tvg-name="兵团卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视",兵团卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/btwssd4m/index.m3u8
-#EXTINF:-1,tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://epg.112114.xyz/logo/黑龙江卫视.png" group-title="卫视",黑龙江卫视
+#EXTINF:-1 tvg-id="46" tvg-name="黑龙江卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/heilongjiang.png" group-title="卫视",黑龙江卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hljwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://epg.112114.xyz/logo/云南卫视.png" group-title="卫视",云南卫视
+#EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视",云南卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/ynwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://epg.112114.xyz/logo/东南卫视.png" group-title="卫视",东南卫视
+#EXTINF:-1 tvg-id="41" tvg-name="东南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongnan.png" group-title="卫视",东南卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dnwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://epg.112114.xyz/logo/河南卫视.png" group-title="卫视",河南卫视
+#EXTINF:-1 tvg-id="47" tvg-name="河南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/henan.png" group-title="卫视",河南卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hnwshd8m/index.m3u8
-#EXTINF:-1,tvg-id="中国教育1台" tvg-name="中国教育1台" tvg-logo="https://epg.112114.xyz/logo/中国教育1台.png" group-title="其他",中国教育-1
+#EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育1台.png" group-title="数字付费",中国教育-1
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/zgjy1thd/index.m3u8
-#EXTINF:-1,tvg-id="中国教育2台" tvg-name="中国教育2台" tvg-logo="https://epg.112114.xyz/logo/中国教育2台.png" group-title="其他",中国教育-2
+#EXTINF:-1 tvg-id="74" tvg-name="中国教育2台" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育2台.png" group-title="数字付费",中国教育-2
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cetv2hd4mc/index.m3u8
-#EXTINF:-1,tvg-id="中国教育4台" tvg-name="中国教育4台" tvg-logo="https://epg.112114.xyz/logo/中国教育4台.png" group-title="其他",中国教育-4
+#EXTINF:-1 tvg-id="1860" tvg-name="中国教育4台" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育4台.png" group-title="数字付费",中国教育-4
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/zgjy4hd8m/index.m3u8
-#EXTINF:-1,tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://epg.112114.xyz/logo/厦门卫视.png" group-title="卫视",厦门卫视
+#EXTINF:-1 tvg-id="68" tvg-name="厦门卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="卫视",厦门卫视
 http://120.210.193.151:8006/120000001002/XMTxmws/index.m3u8
-#EXTINF:-1,tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://epg.112114.xyz/logo/三沙卫视.png" group-title="卫视",三沙卫视
+#EXTINF:-1 tvg-id="72" tvg-name="三沙卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sansha.png" group-title="卫视",三沙卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/sswshd8m/index.m3u8
-#EXTINF:-1,tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://epg.112114.xyz/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+#EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="卫视",内蒙古卫视
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/nmgws2d5m/index.m3u8
-#EXTINF:-1,tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://epg.112114.xyz/logo/金色学堂.png" group-title="其他",金色学堂
+#EXTINF:-1 tvg-id="1274" tvg-name="金色" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinse.png" group-title="数字付费",金色学堂
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jingsepd8m/index.m3u8
-#EXTINF:-1,tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://epg.112114.xyz/logo/动漫秀场.png" group-title="其他",动漫秀场
+#EXTINF:-1 tvg-id="1279" tvg-name="动漫秀场" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/dongmanxiuchang.png" group-title="数字付费",动漫秀场
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dmxc8m/index.m3u8
-#EXTINF:-1,tvg-id="卡酷卡通" tvg-name="卡酷卡通" tvg-logo="https://epg.112114.xyz/logo/卡酷卡通.png" group-title="其他",卡酷卡通
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",卡酷卡通
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/kkse8m/index.m3u8
-#EXTINF:-1,tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="https://epg.112114.xyz/logo/哈哈炫动.png" group-title="其他",哈哈炫动
+#EXTINF:-1 tvg-id="62" tvg-name="哈哈炫动" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/xuandong.png" group-title="数字付费",哈哈炫动
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/hhxd8m/index.m3u8
-#EXTINF:-1,tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://epg.112114.xyz/logo/金鹰卡通.png" group-title="其他",金鹰卡通
+#EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png" group-title="数字付费",金鹰卡通
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jykt/index.m3u8
-#EXTINF:-1,tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://epg.112114.xyz/logo/嘉佳卡通.png" group-title="其他",嘉佳卡通
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jiajiakt.png" group-title="数字付费",嘉佳卡通
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jjkt2d5m/index.m3u8
-#EXTINF:-1,tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://epg.112114.xyz/logo/都市剧场.png" group-title="其他",都市剧场
+#EXTINF:-1 tvg-id="1282" tvg-name="都市剧场" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/doushijuchang.png" group-title="数字付费",都市剧场
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dsjc8m/index.m3u8
-#EXTINF:-1,tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://epg.112114.xyz/logo/法治天地.png" group-title="其他",法治天地
+#EXTINF:-1 tvg-id="1273" tvg-name="法治天地" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/SITV3/SITV3_140x140.png" group-title="数字付费",法治天地
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/fztd8m/index.m3u8
-#EXTINF:-1,tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://epg.112114.xyz/logo/生活时尚.png" group-title="其他",生活时尚
+#EXTINF:-1 tvg-id="1281" tvg-name="生活时尚" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/shenghuoshishang.png" group-title="数字付费",生活时尚
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/shss8m/index.m3u8
-#EXTINF:-1,tvg-id="中国天气" tvg-name="中国天气" tvg-logo="https://epg.112114.xyz/logo/中国天气.png" group-title="其他",中国天气
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",中国天气
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/zgqxhd4mc/index.m3u8
-#EXTINF:-1,tvg-id="直播室" tvg-name="直播室" tvg-logo="https://epg.112114.xyz/logo/直播室.png" group-title="其他",直播室
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",直播室
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/4M-hdnba4/index.m3u8
-#EXTINF:-1,tvg-id="咪咕足球" tvg-name="咪咕足球" tvg-logo="https://epg.112114.xyz/logo/咪咕足球.png" group-title="其他",足球频道
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",足球频道
 http://120.210.193.151:8006/120000001002/XMTzqpd/index.m3u8
-#EXTINF:-1,tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://epg.112114.xyz/logo/游戏风云.png" group-title="其他",游戏风云
+#EXTINF:-1 tvg-id="1283" tvg-name="游戏风云" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/youxifengyun.png" group-title="数字付费",游戏风云
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/yxfy8m/index.m3u8
-#EXTINF:-1,tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://epg.112114.xyz/logo/东方财经.png" group-title="其他",东方财经
+#EXTINF:-1 tvg-id="1258" tvg-name="东方财经" tvg-logo="http://pix1.tvzhe.com/images/logo/channel/SITV14/SITV14_140x140.png" group-title="数字付费",东方财经
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dfcjhd8m/index.m3u8
-#EXTINF:-1,tvg-id="东方购物" tvg-name="东方购物" tvg-logo="https://epg.112114.xyz/logo/东方购物.png" group-title="其他",东方购物
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",东方购物
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dfgwsxhd8m/index.m3u8
-#EXTINF:-1,tvg-id="优购物" tvg-name="优购物" tvg-logo="https://epg.112114.xyz/logo/优购物.png" group-title="其他",优购物
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",优购物
 http://120.210.193.151:8006/120000001001/wlds:8080/ysten-business/live/HD-4000k-1080P-yougw/index.m3u8
-#EXTINF:-1,tvg-id="家有购物" tvg-name="家有购物" tvg-logo="https://epg.112114.xyz/logo/家有购物.png" group-title="其他",家有购物
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",家有购物
 http://120.210.193.151:8006/120000001001/wlds:8080/ysten-business/live/SD-1500k-576P-jiayougw/1.m3u8
-#EXTINF:-1,tvg-id="睛彩篮球" tvg-name="睛彩篮球" tvg-logo="https://epg.112114.xyz/logo/睛彩篮球.png" group-title="其他",睛彩篮球
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",睛彩篮球
 http://120.210.193.151:8006/000000001001/3000000020000011529/3000000020000011529.m3u8
-#EXTINF:-1,tvg-id="睛彩竞技" tvg-name="睛彩竞技" tvg-logo="https://epg.112114.xyz/logo/睛彩竞技.png" group-title="其他",睛彩竞技
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",睛彩竞技
 http://120.210.193.151:8006/000000001001/3000000020000011528/3000000020000011528.m3u8
-#EXTINF:-1,tvg-id="睛彩青少" tvg-name="睛彩青少" tvg-logo="https://epg.112114.xyz/logo/睛彩青少.png" group-title="其他",睛彩青少
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",睛彩青少
 http://120.210.193.151:8006/000000001001/3000000020000031315/3000000020000031315.m3u8
-#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-#EXTINF:-1 tvg-name="安徽导视" tvg-logo="https://live.fanmingming.com/tv/安徽导视.png",安徽导视
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安徽导视
 http://120.210.193.151:8006/120000001002/XMTah_gddspd/index.m3u8
-#EXTINF:-1 tvg-name="安庆经济生活" tvg-logo="https://live.fanmingming.com/tv/安庆经济生活.png",安庆经济生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安庆经济生活
 http://120.210.193.151:8006/120000001002/XMTaqjjsh/1.m3u8
-#EXTINF:-1 tvg-name="安庆新闻" tvg-logo="https://live.fanmingming.com/tv/安庆新闻.png",安庆新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",安庆新闻
 http://120.210.193.151:8006/120000001002/XMTaqxw/1.m3u8
-#EXTINF:-1 tvg-name="蚌埠新闻" tvg-logo="https://live.fanmingming.com/tv/蚌埠新闻.png",蚌埠新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",蚌埠新闻
 http://120.210.193.151:8006/120000001002/XMTbbxw/1.m3u8
-#EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://live.fanmingming.com/tv/兵器科技.png",兵器科技
+#EXTINF:-1 tvg-id="1652" tvg-name="兵器科技" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CCTVPAYFEE8.jpg" group-title="数字付费",兵器科技
 http://120.210.193.151:8006/120000001002/XMTbqsd/1.m3u8
-#EXTINF:-1 tvg-name="亳州农村" tvg-logo="https://live.fanmingming.com/tv/亳州农村.png",亳州农村
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",亳州农村
 http://120.210.193.151:8006/120000001002/XMTbznc/1.m3u8
-#EXTINF:-1 tvg-name="亳州新闻" tvg-logo="https://live.fanmingming.com/tv/亳州新闻.png",亳州新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",亳州新闻
 http://120.210.193.151:8006/120000001002/XMTbzxw/1.m3u8
-#EXTINF:-1 tvg-name="茶" tvg-logo="https://live.fanmingming.com/tv/茶.png",茶
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",茶
 http://120.210.193.151:8006/120000001002/XMTcha/1.m3u8
-#EXTINF:-1 tvg-name="池州文教" tvg-logo="https://live.fanmingming.com/tv/池州文教.png",池州文教
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",池州文教
 http://120.210.193.151:8006/120000001002/XMTczwj/1.m3u8
-#EXTINF:-1 tvg-name="池州新闻" tvg-logo="https://live.fanmingming.com/tv/池州新闻.png",池州新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",池州新闻
 http://120.210.193.151:8006/120000001002/XMTczxw/1.m3u8
-#EXTINF:-1 tvg-name="滁州新闻" tvg-logo="https://live.fanmingming.com/tv/滁州新闻.png",滁州新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",滁州新闻
 http://120.210.193.151:8006/120000001002/XMTchzxw/1.m3u8
-#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://live.fanmingming.com/tv/动漫秀场.png",动漫秀场
+#EXTINF:-1 tvg-id="1279" tvg-name="动漫秀场" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/dongmanxiuchang.png" group-title="数字付费",动漫秀场
 http://120.210.193.151:8006/120000001002/XMTdmxc/1.m3u8
-#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://live.fanmingming.com/tv/动漫秀场.png",动漫秀场
-http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dmxc8m/index.m3u8
-#EXTINF:-1 tvg-name="风云剧场" tvg-logo="https://live.fanmingming.com/tv/风云剧场.png",风云剧场
+#EXTINF:-1 tvg-id="1648" tvg-name="风云剧场" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTBfengyun.png" group-title="数字付费",风云剧场
 http://120.210.193.151:8006/120000001002/XMTfyjc/1.m3u8
-#EXTINF:-1 tvg-name="风云音乐" tvg-logo="https://live.fanmingming.com/tv/风云音乐.png",风云音乐
+#EXTINF:-1 tvg-id="1646" tvg-name="风云音乐" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTVfengyunyinyue.png" group-title="数字付费",风云音乐
 http://120.210.193.151:8006/120000001002/XMTfyyy/1.m3u8
-#EXTINF:-1 tvg-name="风云足球" tvg-logo="https://live.fanmingming.com/tv/风云足球.png",风云足球
+#EXTINF:-1 tvg-id="1424" tvg-name="风云足球" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTVfengyunzuqiu.png" group-title="数字付费",风云足球
 http://120.210.193.151:8006/120000001002/XMTfyzq/1.m3u8
-#EXTINF:-1 tvg-name="阜阳都市" tvg-logo="https://live.fanmingming.com/tv/阜阳都市.png",阜阳都市
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",阜阳都市
 http://120.210.193.151:8006/120000001002/XMTfyds/1.m3u8
-#EXTINF:-1 tvg-name="阜阳公共" tvg-logo="https://live.fanmingming.com/tv/阜阳公共.png",阜阳公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",阜阳公共
 http://120.210.193.151:8006/120000001002/XMTfygg/1.m3u8
-#EXTINF:-1 tvg-name="阜阳教育" tvg-logo="https://live.fanmingming.com/tv/阜阳教育.png",阜阳教育
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",阜阳教育
 http://120.210.193.151:8006/120000001002/XMTfyjy/1.m3u8
-#EXTINF:-1 tvg-name="阜阳新闻" tvg-logo="https://live.fanmingming.com/tv/阜阳新闻.png",阜阳新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",阜阳新闻
 http://120.210.193.151:8006/120000001002/XMTfyxw/1.m3u8
-#EXTINF:-1 tvg-name="海豚健康" tvg-logo="https://live.fanmingming.com/tv/海豚健康.png",海豚健康
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",海豚健康
 http://120.210.193.151:8006/120000001002/XMThtjk/1.m3u8
-#EXTINF:-1 tvg-name="海豚少儿" tvg-logo="https://live.fanmingming.com/tv/海豚少儿.png",海豚少儿
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",海豚少儿
 http://120.210.193.151:8006/120000001002/XMThtse/1.m3u8
-#EXTINF:-1 tvg-name="海豚生活" tvg-logo="https://live.fanmingming.com/tv/海豚生活.png",海豚生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",海豚生活
 http://120.210.193.151:8006/120000001002/XMThtsh/index.m3u8
-#EXTINF:-1 tvg-name="海豚影视" tvg-logo="https://live.fanmingming.com/tv/海豚影视.png",海豚影视
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",海豚影视
 http://120.210.193.151:8006/120000001002/XMThtys/1.m3u8
-#EXTINF:-1 tvg-name="好享购物" tvg-logo="https://live.fanmingming.com/tv/好享购物.png",好享购物
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",好享购物
 http://120.210.193.151:8006/120000001002/XMTGW_hxg/1.m3u8
-#EXTINF:-1 tvg-name="合肥新闻" tvg-logo="https://live.fanmingming.com/tv/合肥新闻.png",合肥新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",合肥新闻
 http://120.210.193.151:8006/120000001002/XMThfxw/1.m3u8
-#EXTINF:-1 tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.com/tv/怀旧剧场.png",怀旧剧场
+#EXTINF:-1 tvg-id="1651" tvg-name="怀旧剧场" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CCTVPAYFEE7.jpg" group-title="数字付费",怀旧剧场
 http://120.210.193.151:8006/120000001002/XMThjjc/1.m3u8
-#EXTINF:-1 tvg-name="淮北新闻" tvg-logo="https://live.fanmingming.com/tv/淮北新闻.png",淮北新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",淮北新闻
 http://120.210.193.151:8006/120000001002/XMThbxw/1.m3u8
-#EXTINF:-1 tvg-name="淮南新闻" tvg-logo="https://live.fanmingming.com/tv/淮南新闻.png",淮南新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",淮南新闻
 http://120.210.193.151:8006/120000001002/XMThnxw/1.m3u8
-#EXTINF:-1 tvg-name="黄山公共" tvg-logo="https://live.fanmingming.com/tv/黄山公共.png",黄山公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",黄山公共
 http://120.210.193.151:8006/120000001002/XMThsgg/1.m3u8
-#EXTINF:-1 tvg-name="黄山新闻" tvg-logo="https://live.fanmingming.com/tv/黄山新闻.png",黄山新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",黄山新闻
 http://120.210.193.151:8006/120000001002/XMThsxw/1.m3u8
-#EXTINF:-1 tvg-name="徽生活" tvg-logo="https://live.fanmingming.com/tv/徽生活.png",徽生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",徽生活
 http://120.210.193.151:8006/120000001002/GDhuish/index.m3u8
-#EXTINF:-1 tvg-name="霍山新闻" tvg-logo="https://live.fanmingming.com/tv/霍山新闻.png",霍山新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",霍山新闻
 http://120.210.193.151:8006/120000001002/XMTah_lahsxw/1.m3u8
-#EXTINF:-1 tvg-name="蚌埠生活" tvg-logo="https://live.fanmingming.com/tv/蚌埠生活.png",蚌埠生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",蚌埠生活
 http://120.210.193.151:8006/120000001002/XMTbbsh/1.m3u8
-#EXTINF:-1 tvg-name="超级电视剧" tvg-logo="https://live.fanmingming.com/tv/超级电视剧.png",超级电视剧
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",超级电视剧
 http://120.210.193.151:8006/120000000058/GITV-AH-11/GITV-AH-11.m3u8
-#EXTINF:-1 tvg-name="超级电影" tvg-logo="https://live.fanmingming.com/tv/超级电影.png",超级电影
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",超级电影
 http://120.210.193.151:8006/120000000058/GITV-AH-12/GITV-AH-12.m3u8
-#EXTINF:-1 tvg-name="超级体育" tvg-logo="https://live.fanmingming.com/tv/超级体育.png",超级体育
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",超级体育
 http://120.210.193.151:8006/120000000058/GITV-AH-1/GITV-AH-1.m3u8
-#EXTINF:-1 tvg-name="超级综艺" tvg-logo="https://live.fanmingming.com/tv/超级综艺.png",超级综艺
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",超级综艺
 http://120.210.193.151:8006/120000000058/GITV-AH-2/GITV-AH-2.m3u8
-#EXTINF:-1 tvg-name="潮妈辣婆" tvg-logo="https://live.fanmingming.com/tv/潮妈辣婆.png",潮妈辣婆
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",潮妈辣婆
 http://120.210.193.151:8006/120000000058/GITV-AH-3/GITV-AH-3.m3u8
-#EXTINF:-1 tvg-name="池州文教生活" tvg-logo="https://live.fanmingming.com/tv/池州文教生活.png",池州文教生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",池州文教生活
 http://120.210.193.151:8006/120000001002/XMTczwjsh/1.m3u8
-#EXTINF:-1 tvg-name="滁州公共" tvg-logo="https://live.fanmingming.com/tv/滁州公共.png",滁州公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",滁州公共
 http://120.210.193.151:8006/120000001002/XMTczgg/1.m3u8
-#EXTINF:-1 tvg-name="滁州科教" tvg-logo="https://live.fanmingming.com/tv/滁州科教.png",滁州科教
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",滁州科教
 http://120.210.193.151:8006/120000001002/XMTczkg/1.m3u8
-#EXTINF:-1 tvg-name="动作电影" tvg-logo="https://live.fanmingming.com/tv/动作电影.png",动作电影
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",动作电影
 http://120.210.193.151:8006/120000000058/GITV-AH-21/GITV-AH-21.m3u8
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://live.fanmingming.com/tv/都市剧场.png",都市剧场
-http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/dsjc8m/index.m3u8
-#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/法治天地.png",法治天地
-http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/fztd8m/index.m3u8
-#EXTINF:-1 tvg-name="繁昌新闻综合" tvg-logo="https://live.fanmingming.com/tv/繁昌新闻综合.png",繁昌新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",繁昌新闻综合
 http://120.210.193.151:8006/120000001002/XMTfcxw/1.m3u8
-#EXTINF:-1 tvg-name="阜南新闻" tvg-logo="https://live.fanmingming.com/tv/阜南新闻.png",阜南新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",阜南新闻
 http://120.210.193.151:8006/120000001002/XMTfnxw/1.m3u8
-#EXTINF:-1 tvg-name="古装剧场" tvg-logo="https://live.fanmingming.com/tv/古装剧场.png",古装剧场
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",古装剧场
 http://120.210.193.151:8006/120000000058/GITV-AH-22/GITV-AH-22.m3u8
-#EXTINF:-1 tvg-name="固镇综合" tvg-logo="https://live.fanmingming.com/tv/固镇综合.png",固镇综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",固镇综合
 http://120.210.193.151:8006/120000001002/XMTgzxw/1.m3u8
-#EXTINF:-1 tvg-name="怀远综合" tvg-logo="https://live.fanmingming.com/tv/怀远综合.png",怀远综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",怀远综合
 http://120.210.193.151:8006/120000001002/XMThyxw/1.m3u8
-#EXTINF:-1 tvg-name="淮北经济生活" tvg-logo="https://live.fanmingming.com/tv/淮北经济生活.png",淮北经济生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",淮北经济生活
 http://120.210.193.151:8006/120000001002/XMThbjjsh/1.m3u8
-#EXTINF:-1 tvg-name="淮南民生" tvg-logo="https://live.fanmingming.com/tv/淮南民生.png",淮南民生
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",淮南民生
 http://120.210.193.151:8006/120000001002/XMThnms/1.m3u8
-#EXTINF:-1 tvg-name="广德生活" tvg-logo="https://live.fanmingming.com/tv/广德生活.png",广德生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",广德生活
 http://120.210.193.151:8006/120000001002/XMTgdsh/1.m3u8
-#EXTINF:-1 tvg-name="广德新闻综合" tvg-logo="https://live.fanmingming.com/tv/广德新闻综合.png",广德新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",广德新闻综合
 http://120.210.193.151:8006/120000001002/XMTgdxw/1.m3u8
-#EXTINF:-1 tvg-name="霍邱新闻综合" tvg-logo="https://live.fanmingming.com/tv/霍邱新闻综合.png",霍邱新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",霍邱新闻综合
 http://120.210.193.151:8006/120000001002/XMThqxw/1.m3u8
-#EXTINF:-1 tvg-name="霍山综合" tvg-logo="https://live.fanmingming.com/tv/霍山综合.png",霍山综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",霍山综合
 http://120.210.193.151:8006/120000001002/XMThszh/1.m3u8
-#EXTINF:-1 tvg-name="绩溪新闻综合" tvg-logo="https://live.fanmingming.com/tv/绩溪新闻综合.png",绩溪新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",绩溪新闻综合
 http://120.210.193.151:8006/120000001002/XMTjxxw/1.m3u8
-#EXTINF:-1 tvg-name="家庭剧场" tvg-logo="https://live.fanmingming.com/tv/家庭剧场.png",家庭剧场
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",家庭剧场
 http://120.210.193.151:8006/120000000058/GITV-AH-9/GITV-AH-9.m3u8
-#EXTINF:-1 tvg-name="江西电视指南" tvg-logo="https://live.fanmingming.com/tv/江西电视指南.png",江西电视指南
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",江西电视指南
 http://120.210.193.151:8006/120000001002/XMTdszn/1.m3u8
-#EXTINF:-1 tvg-name="界首新闻" tvg-logo="https://live.fanmingming.com/tv/界首新闻.png",界首新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",界首新闻
 http://120.210.193.151:8006/120000001002/XMTjsxw/1.m3u8
-#EXTINF:-1 tvg-name="金牌综艺" tvg-logo="https://live.fanmingming.com/tv/金牌综艺.png",金牌综艺
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",金牌综艺
 http://120.210.193.151:8006/120000000058/GITV-AH-19/GITV-AH-19.m3u8
-#EXTINF:-1 tvg-name="金色" tvg-logo="https://live.fanmingming.com/tv/金色.png",金色
+#EXTINF:-1 tvg-id="1274" tvg-name="金色" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinse.png" group-title="数字付费",金色
 http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/jingsepd8m/index.m3u8
-#EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://live.fanmingming.com/tv/金色学堂.png",金色学堂
+#EXTINF:-1 tvg-id="1274" tvg-name="金色" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinse.png" group-title="数字付费",金色学堂
 http://120.210.193.151:8006/120000001002/XMTjspd/1.m3u8
-#EXTINF:-1 tvg-name="金寨新闻" tvg-logo="https://live.fanmingming.com/tv/金寨新闻.png",金寨新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",金寨新闻
 http://120.210.193.151:8006/120000001002/XMTjzxw/1.m3u8
-#EXTINF:-1 tvg-name="惊悚悬疑" tvg-logo="https://live.fanmingming.com/tv/惊悚悬疑.png",惊悚悬疑
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",惊悚悬疑
 http://120.210.193.151:8006/120000000058/GITV-AH-17/GITV-AH-17.m3u8
-#EXTINF:-1 tvg-name="睛彩安徽" tvg-logo="https://live.fanmingming.com/tv/睛彩安徽.png",睛彩安徽
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",睛彩安徽
 http://120.210.193.151:8006/120000001002/XMTjcah/index.m3u8
-#EXTINF:-1 tvg-name="睛彩竞技" tvg-logo="https://live.fanmingming.com/tv/睛彩竞技.png",睛彩竞技
-http://120.210.193.151:8006/000000001001/3000000020000011528/3000000020000011528.m3u8
-#EXTINF:-1 tvg-name="睛彩篮球" tvg-logo="https://live.fanmingming.com/tv/睛彩篮球.png",睛彩篮球
-http://120.210.193.151:8006/000000001001/3000000020000011529/3000000020000011529.m3u8
-#EXTINF:-1 tvg-name="睛彩青少" tvg-logo="https://live.fanmingming.com/tv/睛彩青少.png",睛彩青少
-http://120.210.193.151:8006/000000001001/3000000020000031315/3000000020000031315.m3u8
-#EXTINF:-1 tvg-name="精彩赛事" tvg-logo="https://live.fanmingming.com/tv/精彩赛事.png",精彩赛事
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",精彩赛事
 http://120.210.193.151:8006/120000000058/GITV-AH-4/GITV-AH-4.m3u8
-#EXTINF:-1 tvg-name="精彩影院" tvg-logo="https://live.fanmingming.com/tv/精彩影院.png",精彩影院
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",精彩影院
 http://120.210.193.151:8006/120000000058/GITV-AH-10/GITV-AH-10.m3u8
-#EXTINF:-1 tvg-name="精品大剧" tvg-logo="https://live.fanmingming.com/tv/精品大剧.png",精品大剧
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",精品大剧
 http://120.210.193.151:8006/120000000058/GITV-AH-13/GITV-AH-13.m3u8
-#EXTINF:-1 tvg-name="精品记录" tvg-logo="https://live.fanmingming.com/tv/精品记录.png",精品记录
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",精品记录
 http://120.210.193.151:8006/120000000058/GITV-AH-8/GITV-AH-8.m3u8
-#EXTINF:-1 tvg-name="精品体育" tvg-logo="https://live.fanmingming.com/tv/精品体育.png",精品体育
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",精品体育
 http://120.210.193.151:8006/120000000058/GITV-AH-7/GITV-AH-7.m3u8
-#EXTINF:-1 tvg-name="军旅剧场" tvg-logo="https://live.fanmingming.com/tv/军旅剧场.png",军旅剧场
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",军旅剧场
 http://120.210.193.151:8006/120000000058/GITV-AH-14/GITV-AH-14.m3u8
-#EXTINF:-1 tvg-name="军事评论" tvg-logo="https://live.fanmingming.com/tv/军事评论.png",军事评论
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",军事评论
 http://120.210.193.151:8006/120000000058/GITV-AH-16/GITV-AH-16.m3u8
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://live.fanmingming.com/tv/快乐垂钓.png",快乐垂钓
+#EXTINF:-1 tvg-id="1684" tvg-name="快乐垂钓" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/KUAILECHUIDIAO.jpg" group-title="数字付费",快乐垂钓
 http://120.210.193.151:8006/120000001002/XMTklcd/1.m3u8
-#EXTINF:-1 tvg-name="快乐购" tvg-logo="https://live.fanmingming.com/tv/快乐购.png",快乐购
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",快乐购
 http://120.210.193.151:8006/120000001002/XMTGW_klg/index.m3u8
-#EXTINF:-1 tvg-name="郎溪新闻综合" tvg-logo="https://live.fanmingming.com/tv/郎溪新闻综合.png",郎溪新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",郎溪新闻综合
 http://120.210.193.151:8006/120000001002/XMTlxxw/1.m3u8
-#EXTINF:-1 tvg-name="梨园" tvg-logo="https://live.fanmingming.com/tv/梨园.png",梨园
+#EXTINF:-1 tvg-id="1645" tvg-name="梨园" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CCTVPAYFEE20.jpg" group-title="数字付费",梨园
 http://120.210.193.151:8006/120000001002/XMTliyuan/1.m3u8
-#EXTINF:-1 tvg-name="历史解密" tvg-logo="https://live.fanmingming.com/tv/历史解密.png",历史解密
+#EXTINF:-1 tvg-id="1783" tvg-name="History" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/HistoryChannel.png" group-title="海外",历史解密
 http://120.210.193.151:8006/120000000058/GITV-AH-24/GITV-AH-24.m3u8
-#EXTINF:-1 tvg-name="利辛新闻综合" tvg-logo="https://live.fanmingming.com/tv/利辛新闻综合.png",利辛新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",利辛新闻综合
 http://120.210.193.151:8006/120000001002/XMTlxzh/1.m3u8
-#EXTINF:-1 tvg-name="临泉新闻" tvg-logo="https://live.fanmingming.com/tv/临泉新闻.png",临泉新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",临泉新闻
 http://120.210.193.151:8006/120000001002/XMTlqxw/1.m3u8
-#EXTINF:-1 tvg-name="灵璧文旅经济" tvg-logo="https://live.fanmingming.com/tv/灵璧文旅经济.png",灵璧文旅经济
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",灵璧文旅经济
 http://120.210.193.151:8006/120000001002/XMTlbwl/1.m3u8
-#EXTINF:-1 tvg-name="灵璧新闻综合" tvg-logo="https://live.fanmingming.com/tv/灵璧新闻综合.png",灵璧新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",灵璧新闻综合
 http://120.210.193.151:8006/120000001002/XMTlbxw/1.m3u8
-#EXTINF:-1 tvg-name="六安社会生活" tvg-logo="https://live.fanmingming.com/tv/六安社会生活.png",六安社会生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",六安社会生活
 http://120.210.193.151:8006/120000001002/XMTlashsh/1.m3u8
-#EXTINF:-1 tvg-name="六安新闻" tvg-logo="https://live.fanmingming.com/tv/六安新闻.png",六安新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",六安新闻
 http://120.210.193.151:8006/120000001002/XMTlaxw/1.m3u8
-#EXTINF:-1 tvg-name="六安新闻" tvg-logo="https://live.fanmingming.com/tv/六安新闻.png",六安新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",六安新闻
 http://120.210.193.151:8006/120000001002/XMTLA_xwzh/index.m3u8
-#EXTINF:-1 tvg-name="旅行记录" tvg-logo="https://live.fanmingming.com/tv/旅行记录.png",旅行记录
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",旅行记录
 http://120.210.193.151:8006/120000000058/GITV-AH-29/GITV-AH-29.m3u8
-#EXTINF:-1 tvg-name="马鞍山公共" tvg-logo="https://live.fanmingming.com/tv/马鞍山公共.png",马鞍山公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",马鞍山公共
 http://120.210.193.151:8006/120000001002/XMTmasgg/1.m3u8
-#EXTINF:-1 tvg-name="马鞍山新闻" tvg-logo="https://live.fanmingming.com/tv/马鞍山新闻.png",马鞍山新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",马鞍山新闻
 http://120.210.193.151:8006/120000001002/XMTmasxw/1.m3u8
-#EXTINF:-1 tvg-name="蒙城新闻" tvg-logo="https://live.fanmingming.com/tv/蒙城新闻.png",蒙城新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",蒙城新闻
 http://120.210.193.151:8006/120000001002/XMTmcxw/1.m3u8
-#EXTINF:-1 tvg-name="咪咕冬奥冰上" tvg-logo="https://live.fanmingming.com/tv/咪咕冬奥冰上.png",咪咕冬奥冰上
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",咪咕冬奥冰上
 http://120.210.193.151:8006/120000001002/HD-8000k-1080P-migudongao4/1.m3u8
-#EXTINF:-1 tvg-name="咪咕冬奥雪上" tvg-logo="https://live.fanmingming.com/tv/咪咕冬奥雪上.png",咪咕冬奥雪上
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",咪咕冬奥雪上
 http://120.210.193.151:8006/120000001002/HD-8000k-1080P-migudongao5/1.m3u8
-#EXTINF:-1 tvg-name="咪咕冬奥直击" tvg-logo="https://live.fanmingming.com/tv/咪咕冬奥直击.png",咪咕冬奥直击
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",咪咕冬奥直击
 http://120.210.193.151:8006/120000001002/HD-8000k-1080P-migudongao6/1.m3u8
-#EXTINF:-1 tvg-name="咪咕足球" tvg-logo="https://live.fanmingming.com/tv/咪咕足球.png",咪咕足球
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",咪咕足球
 http://120.210.193.151:8006/120000001002/XMTzqpd/index.m3u8
-#EXTINF:-1 tvg-name="名人传记" tvg-logo="https://live.fanmingming.com/tv/名人传记.png",名人传记
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",名人传记
 http://120.210.193.151:8006/120000000058/GITV-AH-28/GITV-AH-28.m3u8
-#EXTINF:-1 tvg-name="南陵新闻综合" tvg-logo="https://live.fanmingming.com/tv/南陵新闻综合.png",南陵新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",南陵新闻综合
 http://120.210.193.151:8006/120000001002/XMTnlxw/1.m3u8
-#EXTINF:-1 tvg-name="农业致富" tvg-logo="https://live.fanmingming.com/tv/农业致富.png",农业致富
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",农业致富
 http://120.210.193.151:8006/120000000058/GITV-AH-5/GITV-AH-5.m3u8
-#EXTINF:-1 tvg-name="女性时尚" tvg-logo="https://live.fanmingming.com/tv/女性时尚.png",女性时尚
+#EXTINF:-1 tvg-id="1653" tvg-name="女性时尚" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTVnvxing.png" group-title="数字付费",女性时尚
 http://120.210.193.151:8006/120000001002/XMTnxss/1.m3u8
-#EXTINF:-1 tvg-name="七彩戏剧" tvg-logo="https://live.fanmingming.com/tv/七彩戏剧.png",七彩戏剧
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",七彩戏剧
 http://120.210.193.151:8006/120000001002/XMTqcxj/1.m3u8
-#EXTINF:-1 tvg-name="祁门综合" tvg-logo="https://live.fanmingming.com/tv/祁门综合.png",祁门综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",祁门综合
 http://120.210.193.151:8006/120000001002/XMTqmxw/1.m3u8
-#EXTINF:-1 tvg-name="潜山综合" tvg-logo="https://live.fanmingming.com/tv/潜山综合.png",潜山综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",潜山综合
 http://120.210.193.151:8006/120000001002/XMTqszh/1.m3u8
-#EXTINF:-1 tvg-name="热播精选" tvg-logo="https://live.fanmingming.com/tv/热播精选.png",热播精选
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",热播精选
 http://120.210.193.151:8006/120000000058/GITV-AH-15/GITV-AH-15.m3u8
-#EXTINF:-1 tvg-name="舌尖美食" tvg-logo="https://live.fanmingming.com/tv/舌尖美食.png",舌尖美食
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",舌尖美食
 http://120.210.193.151:8006/120000000058/GITV-AH-25/GITV-AH-25.m3u8
-#EXTINF:-1 tvg-name="歙县综合" tvg-logo="https://live.fanmingming.com/tv/歙县综合.png",歙县综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",歙县综合
 http://120.210.193.151:8006/120000001002/XMTshxzh/1.m3u8
-#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://live.fanmingming.com/tv/生活时尚.png",生活时尚
-http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/shss8m/index.m3u8
-#EXTINF:-1 tvg-name="诗词歌赋" tvg-logo="https://live.fanmingming.com/tv/诗词歌赋.png",诗词歌赋
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",诗词歌赋
 http://120.210.193.151:8006/120000000058/GITV-AH-26/GITV-AH-26.m3u8
-#EXTINF:-1 tvg-name="世界地理" tvg-logo="https://live.fanmingming.com/tv/世界地理.png",世界地理
+#EXTINF:-1 tvg-id="1649" tvg-name="世界地理" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTVshijiedili.png" group-title="数字付费",世界地理
 http://120.210.193.151:8006/120000001002/XMTsjdl/1.m3u8
-#EXTINF:-1 tvg-name="寿县综合" tvg-logo="https://live.fanmingming.com/tv/寿县综合.png",寿县综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",寿县综合
 http://120.210.193.151:8006/120000001002/XMTshouxzh/1.m3u8
-#EXTINF:-1 tvg-name="泗县新闻" tvg-logo="https://live.fanmingming.com/tv/泗县新闻.png",泗县新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",泗县新闻
 http://120.210.193.151:8006/120000001002/XMTsxxw/1.m3u8
-#EXTINF:-1 tvg-name="宿州科教生活" tvg-logo="https://live.fanmingming.com/tv/宿州科教生活.png",宿州科教生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",宿州科教生活
 http://120.210.193.151:8006/120000001002/XMTszkj/1.m3u8
-#EXTINF:-1 tvg-name="宿州新闻" tvg-logo="https://live.fanmingming.com/tv/宿州新闻.png",宿州新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",宿州新闻
 http://120.210.193.151:8006/120000001002/XMTszxw/1.m3u8
-#EXTINF:-1 tvg-name="濉溪综合" tvg-logo="https://live.fanmingming.com/tv/濉溪综合.png",濉溪综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",濉溪综合
 http://120.210.193.151:8006/120000001002/XMTsxzh/1.m3u8
-#EXTINF:-1 tvg-name="太湖新闻综合" tvg-logo="https://live.fanmingming.com/tv/太湖新闻综合.png",太湖新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",太湖新闻综合
 http://120.210.193.151:8006/120000001002/XMTthxw/1.m3u8
-#EXTINF:-1 tvg-name="铜陵新闻" tvg-logo="https://live.fanmingming.com/tv/铜陵新闻.png",铜陵新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",铜陵新闻
 http://120.210.193.151:8006/120000001002/XMTtlxw/1.m3u8
-#EXTINF:-1 tvg-name="屯溪融媒" tvg-logo="https://live.fanmingming.com/tv/屯溪融媒.png",屯溪融媒
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",屯溪融媒
 http://120.210.193.151:8006/120000001002/XMTtxrm/1.m3u8
-#EXTINF:-1 tvg-name="文化精品" tvg-logo="https://live.fanmingming.com/tv/文化精品.png",文化精品
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",文化精品
 http://120.210.193.151:8006/120000001002/XMTysjp/1.m3u8
-#EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://live.fanmingming.com/tv/文物宝库.png",文物宝库
+#EXTINF:-1 tvg-id="1680" tvg-name="文物宝库" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/WENWUBAOKU.jpg" group-title="数字付费",文物宝库
 http://120.210.193.151:8006/120000001002/XMTwenwu/1.m3u8
-#EXTINF:-1 tvg-name="芜湖公共" tvg-logo="https://live.fanmingming.com/tv/芜湖公共.png",芜湖公共
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",芜湖公共
 http://120.210.193.151:8006/120000001002/XMTwhgg/1.m3u8
-#EXTINF:-1 tvg-name="芜湖教育" tvg-logo="https://live.fanmingming.com/tv/芜湖教育.png",芜湖教育
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",芜湖教育
 http://120.210.193.151:8006/120000001002/XMTwhjy/1.m3u8
-#EXTINF:-1 tvg-name="芜湖生活" tvg-logo="https://live.fanmingming.com/tv/芜湖生活.png",芜湖生活
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",芜湖生活
 http://120.210.193.151:8006/120000001002/XMTwhsh/1.m3u8
-#EXTINF:-1 tvg-name="芜湖新闻" tvg-logo="https://live.fanmingming.com/tv/芜湖新闻.png",芜湖新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",芜湖新闻
 http://120.210.193.151:8006/120000001002/XMTwhxxw/1.m3u8
-#EXTINF:-1 tvg-name="芜湖新闻" tvg-logo="https://live.fanmingming.com/tv/芜湖新闻.png",芜湖新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",芜湖新闻
 http://120.210.193.151:8006/120000001002/XMTwhxw/1.m3u8
-#EXTINF:-1 tvg-name="桐城综合" tvg-logo="https://live.fanmingming.com/tv/桐城综合.png",桐城综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",桐城综合
 http://120.210.193.151:8006/120000001002/XMTtcxw/1.m3u8
-#EXTINF:-1 tvg-name="铜陵教育科技" tvg-logo="https://live.fanmingming.com/tv/铜陵教育科技.png",铜陵教育科技
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",铜陵教育科技
 http://120.210.193.151:8006/120000001002/XMTtljy/1.m3u8
-#EXTINF:-1 tvg-name="涡阳新闻综合" tvg-logo="https://live.fanmingming.com/tv/涡阳新闻综合.png",涡阳新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",涡阳新闻综合
 http://120.210.193.151:8006/120000001002/XMTgyxw/1.m3u8
-#EXTINF:-1 tvg-name="无为综合" tvg-logo="https://live.fanmingming.com/tv/无为综合.png",无为综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",无为综合
 http://120.210.193.151:8006/120000001002/XMTwwxw/1.m3u8
-#EXTINF:-1 tvg-name="五河新闻综合" tvg-logo="https://live.fanmingming.com/tv/五河新闻综合.png",五河新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",五河新闻综合
 http://120.210.193.151:8006/120000001002/XMTwuhxw/1.m3u8
-#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://live.fanmingming.com/tv/武术世界.png",武术世界
+#EXTINF:-1 tvg-id="1675" tvg-name="武术世界" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/WUSHUSHIJIE.jpg" group-title="数字付费",武术世界
 http://120.210.193.151:8006/120000001002/XMTwushu/1.m3u8
-#EXTINF:-1 tvg-name="萧县新闻综合" tvg-logo="https://live.fanmingming.com/tv/萧县新闻综合.png",萧县新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",萧县新闻综合
 http://120.210.193.151:8006/120000001002/XMTxxxw/1.m3u8
-#EXTINF:-1 tvg-name="休宁新闻综合" tvg-logo="https://live.fanmingming.com/tv/休宁新闻综合.png",休宁新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",休宁新闻综合
 http://120.210.193.151:8006/120000001002/XMTxnxw/1.m3u8
-#EXTINF:-1 tvg-name="宣城新闻" tvg-logo="https://live.fanmingming.com/tv/宣城新闻.png",宣城新闻
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",宣城新闻
 http://120.210.193.151:8006/120000001002/XMTxcxw/1.m3u8
-#EXTINF:-1 tvg-name="央广购物" tvg-logo="https://live.fanmingming.com/tv/央广购物.png",央广购物
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",央广购物
 http://120.210.193.151:8006/120000001002/XMTGW_yggw/index.m3u8
-#EXTINF:-1 tvg-name="央视台球" tvg-logo="https://live.fanmingming.com/tv/央视台球.png",央视台球
+#EXTINF:-1 tvg-id="1673" tvg-name="央视台球" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTVtaiqiu.png" group-title="央视",央视台球
 http://120.210.193.151:8006/120000001002/XMTystq/1.m3u8
-#EXTINF:-1 tvg-name="黟县新闻综合" tvg-logo="https://live.fanmingming.com/tv/黟县新闻综合.png",黟县新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",黟县新闻综合
 http://120.210.193.151:8006/120000001002/XMTyixxw/1.m3u8
-#EXTINF:-1 tvg-name="怡伴健康" tvg-logo="https://live.fanmingming.com/tv/怡伴健康.png",怡伴健康
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",怡伴健康
 http://120.210.193.151:8006/120000000058/GITV-AH-6/GITV-AH-6.m3u8
-#EXTINF:-1 tvg-name="义安新闻综合" tvg-logo="https://live.fanmingming.com/tv/义安新闻综合.png",义安新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",义安新闻综合
 http://120.210.193.151:8006/120000001002/XMTyaxw/1.m3u8
-#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.com/tv/优漫卡通.png",优漫卡通
+#EXTINF:-1 tvg-id="348" tvg-name="优漫卡通" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/youman.png" group-title="数字付费",优漫卡通
 http://120.210.193.151:8006/120000000058/G_YOUMAN/index.m3u8
-#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png",游戏风云
-http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/yxfy8m/index.m3u8
-#EXTINF:-1 tvg-name="岳西新闻综合" tvg-logo="https://live.fanmingming.com/tv/岳西新闻综合.png",岳西新闻综合
+#EXTINF:-1 tvg-id="" tvg-name="noepg" tvg-logo="" group-title="未分类",岳西新闻综合
 http://120.210.193.151:8006/120000001002/XMTyxxw/1.m3u8
