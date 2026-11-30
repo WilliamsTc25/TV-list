@@ -17,6 +17,16 @@ http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000645
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000652
 #EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视",四川卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
+#EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视",贵州卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000663
+#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视",重庆卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000665
+#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视",辽宁卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000664
+#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视",江西卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000666
+#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视",天津卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000667
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijing.png" group-title="卫视",北京卫视4K(银河)
 http://10.255.127.35:6060/gitv_live/G_BEIJING-4K/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 #EXTINF:-1 tvg-id="31" tvg-name="东方卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/dongfang.png" group-title="卫视",东方卫视4K(银河)
@@ -128,7 +138,7 @@ http://10.255.127.35:6060/gitv_live/G_GUANGXI-HQ/index.m3u8?Playtype=1&gMac=00&p
 #EXTINF:-1 tvg-id="59" tvg-name="青海卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/qinghai.png" group-title="卫视",青海卫视
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000096
 #EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/neimeng.png" group-title="卫视",内蒙古卫视
-http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000098
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000658
 #EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shanxi_.png" group-title="卫视",山西卫视
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000099
 #EXTINF:-1 tvg-id="68" tvg-name="厦门卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/xiamen.png" group-title="卫视",厦门卫视
